@@ -47,7 +47,7 @@ A rename can be split across layers and releases: the new macro lands in `quantu
 <!-- BEGIN GENERATED INDEX -->
 
 - **Source repo:** [qmk/qmk_firmware](https://github.com/qmk/qmk_firmware)
-- **Scope:** scanned `0.19.0` → **`0.35.0`** (210 release tags). **20** of those releases changed at least one keycode layer (newest cataloged: `0.34.0` — `keycodes_migration.py --to latest` resolves to it).
+- **Scope:** scanned `0.19.0` → **`0.35.1`** (211 release tags). **20** of those releases changed at least one keycode layer (newest cataloged: `0.34.0` — `keycodes_migration.py --to latest` resolves to it).
 - **Generated:** UTC `2026-12-16`.
 
 ## Per-layer change coverage (cross-check)
